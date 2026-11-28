@@ -1,0 +1,574 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f5f5f7;
+  background: #0b0d14;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0b0d14;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  max-width: 680px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 24px 18px 30px;
+  background:
+    radial-gradient(circle at top right, #25204a 0, transparent 32%),
+    #0b0d14;
+}
+
+.topbar,
+.brand,
+.summary,
+.section-heading,
+.task-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+.logo,
+.profile {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 15px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #8b5cf6, #5b35d5);
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.brand p {
+  margin: 4px 0 0;
+  color: #9295a8;
+  font-size: 11px;
+}
+
+.profile {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #51418d;
+  background: #1b1930;
+}
+
+.welcome {
+  margin: 38px 0 24px;
+}
+
+.eyebrow {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome h2 {
+  margin: 10px 0;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+
+.welcome > p:last-child {
+  color: #a4a6b7;
+  font-size: 13px;
+}
+
+.summary {
+  gap: 12px;
+}
+
+.summary-card {
+  flex: 1;
+  padding: 18px;
+  border: 1px solid #292b3a;
+  border-radius: 18px;
+  background: #151722;
+}
+
+.summary-card span,
+.summary-card small {
+  display: block;
+  color: #a4a6b7;
+  font-size: 11px;
+}
+
+.summary-card strong {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 29px;
+}
+
+.task-section,
+.quick-section {
+  margin-top: 30px;
+}
+
+.section-heading h3,
+.quick-section h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #999bad;
+  font-size: 11px;
+}
+
+.task-input {
+  gap: 10px;
+  margin-top: 16px;
+  padding: 8px;
+  border: 1px solid #303143;
+  border-radius: 15px;
+  background: #151722;
+}
+
+.task-input input {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  outline: none;
+  color: white;
+  background: transparent;
+  font-size: 13px;
+}
+
+.task-input input::placeholder {
+  color: #777a8e;
+}
+
+.task-input button {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  background: #7651e8;
+  font-size: 25px;
+}
+
+.task-list {
+  margin-top: 12px;
+}
+
+.empty {
+  padding: 28px 10px;
+  text-align: center;
+  border: 1px dashed #343548;
+  border-radius: 16px;
+}
+
+.empty span {
+  font-size: 28px;
+}
+
+.empty p {
+  margin: 10px 0 5px;
+  font-size: 13px;
+}
+
+.empty small {
+  color: #898b9d;
+  font-size: 11px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 9px;
+  padding: 14px;
+  border: 1px solid #292b3a;
+  border-radius: 14px;
+  color: white;
+  background: #151722;
+  text-align: left;
+  font-size: 13px;
+}
+
+.check {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #55566a;
+  border-radius: 7px;
+  color: white;
+}
+
+.completed {
+  color: #777a8e;
+  text-decoration: line-through;
+}
+
+.completed .check {
+  border-color: #7651e8;
+  background: #7651e8;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.quick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 17px;
+  border: 1px solid #292b3a;
+  border-radius: 17px;
+  background: #151722;
+}
+
+.quick-card span {
+  font-size: 23px;
+}
+
+.quick-card strong {
+  font-size: 13px;
+}
+
+.quick-card small {
+  color: #9295a8;
+  font-size: 10px;
+}
+
+footer {
+  margin-top: 35px;
+  color: #676a7c;
+  text-align: center;
+  font-size: 10px;
+}
+
+@media (min-width: 600px) {
+  .app {
+    padding: 32px 28px;
+  }
+}
+
+.expense-section {
+  margin-top: 30px;
+}
+
+.expense-form {
+  display: grid;
+  grid-template-columns: 1fr 110px auto;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 8px;
+  border: 1px solid #303143;
+  border-radius: 15px;
+  background: #151722;
+}
+
+.expense-form input {
+  min-width: 0;
+  padding: 10px;
+  border: 0;
+  outline: none;
+  color: white;
+  background: transparent;
+  font-size: 12px;
+}
+
+.expense-form input::placeholder {
+  color: #777a8e;
+}
+
+.expense-form button {
+  padding: 0 13px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: #7651e8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.expense-list {
+  margin-top: 12px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 14px;
+  border: 1px solid #292b3a;
+  border-radius: 13px;
+  background: #151722;
+  font-size: 12px;
+}
+
+.expense-item strong {
+  color: #c4b5fd;
+}
+
+.expense-empty {
+  padding: 16px;
+  color: #9295a8;
+  text-align: center;
+  font-size: 11px;
+}
+
+/* SANDIP-REMINDER-PRO */
+.reminder-section {
+  margin-top: 30px;
+}
+
+.reminder-panel {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #343047;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #191827, #12131c);
+}
+
+.reminder-form {
+  display: grid;
+  gap: 10px;
+}
+
+.reminder-form input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #343247;
+  border-radius: 12px;
+  outline: none;
+  color: #f5f3ff;
+  background: #10111a;
+  font-size: 13px;
+}
+
+.reminder-form input:focus {
+  border-color: #8b6cf6;
+  box-shadow: 0 0 0 3px #8b6cf620;
+}
+
+.reminder-form input::placeholder {
+  color: #77768d;
+}
+
+.reminder-form button {
+  padding: 13px;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(135deg, #8b5cf6, #6d4be8);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.reminder-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reminder-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #302e42;
+  border-radius: 15px;
+  background: #171722;
+}
+
+.reminder-card.reminder-done {
+  opacity: 0.65;
+}
+
+.reminder-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.reminder-card-content strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #f0edff;
+  font-size: 13px;
+}
+
+.reminder-card-content small {
+  display: block;
+  margin-top: 6px;
+  color: #a3a1b8;
+  font-size: 11px;
+}
+
+.reminder-status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  color: #c4b5fd;
+  background: #6d4be820;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.reminder-status.overdue {
+  color: #fca5a5;
+  background: #ef444420;
+}
+
+.reminder-status.completed {
+  color: #86efac;
+  background: #22c55e20;
+}
+
+.reminder-action {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.reminder-action button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #38354c;
+  border-radius: 9px;
+  color: #c4b5fd;
+  background: #222031;
+  font-size: 13px;
+}
+
+.reminder-empty {
+  padding: 22px 12px;
+  border: 1px dashed #39364e;
+  border-radius: 14px;
+  color: #9290a8;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (min-width: 600px) {
+  .reminder-form {
+    grid-template-columns: 1fr 1fr auto;
+    align-items: center;
+  }
+
+  .reminder-form button {
+    height: 44px;
+  }
+}
+
+/* SANDIP-NOTIFICATION-CONTROL */
+.notification-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 12px;
+  border: 1px solid #343047;
+  border-radius: 13px;
+  background: #12121c;
+}
+.notification-control strong,
+.notification-control small {
+  display: block;
+}
+.notification-control strong {
+  color: #e9e4ff;
+  font-size: 12px;
+}
+.notification-control small {
+  margin-top: 5px;
+  color: #9693aa;
+  font-size: 10px;
+}
+.notification-control button {
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: #7651e8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* SANDIP-BACKUP-PANEL */
+.backup-panel {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid #343047;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #191629, #11111b);
+}
+.backup-heading,
+.backup-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.backup-heading h3 { margin: 0; color: #eee9ff; }
+.backup-heading p { margin: 6px 0 0; color: #9693aa; font-size: 12px; }
+.backup-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #302653;
+  color: #c9baff;
+}
+.backup-actions { margin: 16px 0 12px; }
+.backup-actions button,
+.restore-button {
+  flex: 1;
+  text-align: center;
+  padding: 11px 8px;
+  border: 0;
+  border-radius: 11px;
+  background: #7651e8;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+.restore-button { background: #302653; }
+.restore-button input { display: none; }
+.backup-panel > small { color: #9693aa; font-size: 10px; }
+
+
+
+
